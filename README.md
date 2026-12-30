@@ -48,5 +48,3 @@ Maps are binary (disconnectome probability >= 0.5). Only voxels affected in at l
 ## Not included
 
 The tract density index script, Neurosynth decoding, power analysis and the code for Figure 4.
-
-Clear notebook outputs before committing: they can contain patient-level data.
