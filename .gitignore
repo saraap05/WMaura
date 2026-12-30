@@ -1,0 +1,15 @@
+# patient data and results: never commit
+data/
+*.nii
+*.nii.gz
+*.xlsx
+*.csv
+*.docx
+*.png
+*.mat
+subject_order.csv
+for_claude.txt
+# python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
